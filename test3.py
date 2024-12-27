@@ -1,0 +1,178 @@
+import json
+
+# 表格数据
+table_data = """10.0.0.20	 AH_DMZ_I00_CS01	H3C Device	 DBapp@12511133
+ 10.0.0.30	 AH_PUB_H00_CS01	H3C Device	 DBapp@12511133
+ 10.0.0.40	 AH_TES_E00_CS01	H3C Device	 DBapp@12511133
+ 10.1.1.120	 AH_TES_G01_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.121	 AH_TES_G02_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.122	 AH_TES_G03_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.123	 AH_TES_G04_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.124	 AH_TES_G05_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.125	 AH_TES_G06_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.126	 AH_TES_G07_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.127	 AH_TES_G08_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.128	 AH_TES_G09_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.129	 AH_TES_G10_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.130	 AH_TES_G11_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.131	 AH_TES_G12_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.132	 AH_TES_G13_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.133	 AH_TES_G14_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.160	 AH_TES_9F_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.164	 AH_TES_G13_AS02	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.165	 AH_TES_G14_AS02	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.167	 AH_TES_G12_AS02	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.168	 AH_TES_E07_AS02	H3C Device	$i$XkU4(R&O2Ay4Q
+ 10.1.1.169	 AH_TES_E06_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.173	 AH_TES_F12_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.174	 AH_TES_F10_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.175	 AH_TES_F08_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.176	 AH_TES_F06_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.177	 AH_TES_F04_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.178	 AH_TES_F01_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.179	 AH_TES_E16_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.180	 AH_TES_E14_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.181	 AH_TES_E12_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.182	 AH_TES_E10_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.183	 AH_TES_C03_AS02	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.185	 AH_TES_E02_AS02	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.186	 AH_TES_E02_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.187	 AH_TES_D15_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.188	 AH_TES_D13_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.189	 AH_TES_D11_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.190	 AH_TES_D09_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.191	 AH_TES_D07_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.192	 AH_TES_D05_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.193	 AH_TES_D03_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.194	 AH_TES_C15_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.195	 AH_TES_C13_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.196	 AH_TES_C11_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.197	 AH_TES_C09_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.198	 AH_TES_C07_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.199	 AH_TES_C05_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.200	 AH_TES_C03_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.201	 AH_TES_C04_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.202	 AH_TES_C06_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.203	 AH_TES_C08_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.204	 AH_TES_C10_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.205	 AH_TES_C12_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.206	 AH_TES_C14_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.207	 AH_TES_C16_AS01	H3C Device	$i$XkU4(R&O2Ay4Q
+ 10.1.1.209	 AH_TES_D04_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.210	 AH_TES_D06_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.211	 AH_TES_D08_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.212	 AH_TES_D10_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.213	 AH_TES_D12_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.214	 AH_TES_D14_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.215	 AH_TES_E01_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.216	 AH_TES_E03_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.217	 AH_TES_E05_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.218	 AH_TES_E07_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.219	 AH_TES_E09_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.220	 AH_TES_E11_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.221	 AH_TES_E13_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.222	 AH_TES_E15_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.223	 AH_TES_F02_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.224	 AH_JF_F03_WW_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.225	 AH_TES_F05_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.226	 AH_TES_F07_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.227	 AH_TES_F09_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.228	 AH_TES_F11_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.229	 AH_TES_F13_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.250	 AH_TES_F10_AS02	H3C Device	$i$XkU4(R&O2Ay4Q
+ 10.1.1.251	 AH_TES_F01_AS02	Huawei Quidway Device	 DasNet@12511133
+ 10.1.1.252	 AH_TES_D02_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.1.1.253	 AH_TES_E08_AS01	H3C Device	$i$XkU4(R&O2Ay4Q
+ 10.20.254.10	 AH_PUB_I10_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.12	 AH_PUB_H12_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.13	 AH_PUB_H13_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.14	 AH_PUB_H14_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.15	 AH_PUB_I09_AS02	H3C Device	$i$XkU4(R&O2Ay4Q
+ 10.20.254.16	 AH_PUB_I10_AS02	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.17	 AH_PUB_I07_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.18	 AH_PUB_I08_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.28	 AH_PUB_I08_AS02	H3C Device	$i$XkU4(R&O2Ay4Q
+ 10.20.254.42	 AH_PUB_I11_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.43	 AH_PUB_I12_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.44	 AH_PUB_I13_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.45	 AH_PUB_I14_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.46	 AH_PUB_I15_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.47	 AH_PUB_I11_AS02	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.48	 AH_PUB_I12_AS02	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.49	 AH_PUB_I16_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.50	 AH_PUB_I16_AS02	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.51	 AH_PUB_I14_AS02	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.52	 AH_PUB_H09_AS02	H3C Device	$i$XkU4(R&O2Ay4Q
+ 10.20.254.54	 AH_PUB_H07_AS02	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.55	 AH_PUB_H04_AS02	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.56	 AH_PUB_H02_AS02	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.57	 AH_PUB_H01_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.58	 AH_PUB_H02_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.59	 AH_PUB_H03_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.60	 AH_PUB_H04_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.61	 AH_PUB_H05_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.62	 AH_PUB_H06_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.63	 AH_PUB_H07_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.64	 AH_PUB_H08_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.65	 AH_PUB_H09_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.66	 AH_PUB_H10_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.67	 AH_PUB_H11_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.68	 AH_PUB_H01_AS03	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.69	 AH_PUB_H14_AS02	Huawei Quidway Device	 DasNet@12511133
+ 10.20.254.70	 AH_PUB_H15_AS01	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.71	 AH_PUB_H10_AS02	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.73	 AH_PUB_H08_AS02	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.74	 AH_PUB_H01_AS02	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.75	 AH_PUB_H02_AS03	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.76	 AH_PUB_H05_AS02	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.77	 AH_PUB_H06_AS02	H3C Device	 $i$XkU4(R&O2Ay4Q
+ 10.20.254.80	 AH_PUB_H13_AS02	H3C Device	$i$XkU4(R&O2Ay4Q
+ 10.20.254.9	 AH_PUB_I09_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.21.254.2	 AH_DMZ_I01_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.21.254.3	 AH_DMZ_I02_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.21.254.4	 AH_DMZ_I03_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.21.254.5	 AH_DMZ_I04_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.21.254.6	 AH_DMZ_I05_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.21.254.7	 AH_DMZ_I06_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.24.0.5	 AH_EXT_G01_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.13	 AH_TES_J01_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.14	 AH_TES_J02_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.15	 AH_TES_J03_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.16	 AH_TES_J04_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.160	 AH_TES_16F_AS01	H3C Device	 DBapp@12511133
+ 10.50.254.17	 AH_TES_J05_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.18	 AH_TES_J06_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.180	 AH_TES_18F_AS01	H3C Device	 DBapp@12511133
+ 10.50.254.19	 AH_TES_J07_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.20	 AH_TES_J08_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.21	 AH_TES_J09_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.22	 AH_TES_J10_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.23	 AH_TES_J11_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.24	 AH_TES_J12_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.25	 AH_TES_J13_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.26	 AH_TES_J14_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.27	 AH_TES_J15_AS01	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.30	 AH_TES_J13_AS02	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.31	 AH_TES_J02_AS02	Huawei Quidway Device	 DasNet@12511133
+ 10.50.254.39	 AH_TES_J10_AS02	Huawei Quidway Device	 DasNet@12511133
+ 10.0.0.1	 AH_COR_G01_CS01	H3C Device	 DBapp@12511133"""
+
+# 输出的 JSON 数据结构
+json_data = {"access_switches": []}
+
+# 处理每一行数据
+for line in table_data.split("\n"):
+    # 使用 Tab 分隔数据
+    ip, name, brand, password = line.strip().split("\t")
+    # 添加到 JSON 数据结构中
+    json_data["access_switches"].append({
+        "name": name.strip(),
+        "brand": brand.strip(),
+        "ip": ip.strip(),
+        "password": password.strip()
+          # 这个值在你的输入数据中并不存在，所以这里硬编码为 "Huawei"
+    })
+
+# 将字典转换为 JSON 字符串并打印
+json_str = json.dumps(json_data, indent=4)
+print(json_str)
