@@ -1,0 +1,195 @@
+2018.gcsis.cn -> Unable to resolve
+2019.gcsis.cn -> Unable to resolve
+2020.gcsis.cn -> Unable to resolve
+2021.gcsis.cn -> 122.228.223.249
+91ctf.com -> 183.129.189.59
+agent-martech.dbappsecurity.com.cn -> 183.47.237.6
+ahdisk.dbappsecurity.com.cn -> 10.20.121.128
+ahehr.dbappsecurity.com.cn -> 10.50.16.36
+ailpha.dbappsecurity.com.cn -> 10.20.121.128
+aiservice.dbappsecurity.com.cn -> 60.12.5.93
+anhenggongyi.com -> 121.199.77.92
+anhengtong.dbappsecurity.com.cn -> 115.236.55.101
+api-martech.dbappsecurity.com.cn -> 119.188.15.231
+app-martech.dbappsecurity.com.cn -> 222.186.168.163
+app.linkedbyx.com -> 61.164.153.48
+aptcloud.dbappsecurity.com.cn -> 60.12.5.91
+asiangames.bountyteam.com -> 115.233.206.245
+authapi.linkedbyx.com -> Unable to resolve
+auto-martech.dbappsecurity.com.cn -> 119.188.15.231
+autoapi-martech.dbappsecurity.com.cn -> 115.231.227.166
+baoxianfengkong.dbappsecurity.com.cn -> 115.233.206.245
+bbs-test.dbappsecurity.com.cn -> Unable to resolve
+bbs.dbappsecurity.com.cn -> 10.20.121.112
+bbs.linkedbyx.com -> 122.228.10.42
+bbsadmin.linkedbyx.com -> 61.164.153.48
+bountyteam.com -> 203.107.45.167
+bug.bountyteam.com -> 115.233.206.245
+case.gcsis.cn -> Unable to resolve
+challenge.gcsis.cn -> 49.232.229.102
+cid.das-security.cn -> 10.50.96.21
+cloud-iot.dbappsecurity.com.cn -> 115.233.206.245
+cmdbapi.linkedbyx.com -> Unable to resolve
+cminio.dbappsecurity.com.cn -> 10.20.121.112
+cmsapi.linkedbyx.com -> Unable to resolve
+coolapi.linkedbyx.com -> 47.97.214.191
+coolgroupapi.linkedbyx.com -> Unable to resolve
+cst.91ctf.com -> 122.228.10.42
+cyberslab.com -> Unable to resolve
+das-ai.com -> 10.20.121.128
+dasasstapi.dbappsecurity.com.cn -> 101.69.122.166
+dasctf.com -> 36.25.254.9
+dasctfexercise.91ctf.com -> 122.228.10.42
+dasv.dasctf.com -> 112.132.119.60
+dasv.dbappsecurity.com.cn -> 115.233.206.245
+dbappsecurity.com.cn -> Unable to resolve
+dev.linkedbyx.com -> 122.228.10.42
+dinggroupapi.linkedbyx.com -> Unable to resolve
+display.dbappsecurity.com.cn -> 183.136.237.221
+down.gcsis.cn -> 101.66.162.82
+download.dbappsecurity.com.cn -> 10.20.121.112
+dtc.dbappsecurity.com.cn -> 60.12.5.93
+dvwa.0x557.wang -> Unable to resolve
+edr.dbappsecurity.com.cn -> 115.238.91.55
+education.linkedbyx.com -> Unable to resolve
+ehrbiptest.dbappsecurity.com.cn -> 10.50.67.84
+eldownload.dbappsecurity.com.cn -> 115.227.35.42
+elupload.dbappsecurity.com.cn -> 115.233.206.245
+enterprise-martech.dbappsecurity.com.cn -> 222.186.168.162
+enterpriseapi.linkedbyx.com -> Unable to resolve
+entry-test.dbappsecurity.com.cn -> 115.233.206.245
+entry.dbappsecurity.com.cn -> 10.20.121.128
+evaluation.linkedbyx.com -> Unable to resolve
+exam1.linkedbyx.com -> 61.164.153.48
+examapi.linkedbyx.com -> 123.129.198.249
+expo.gcsis.cn -> 101.66.162.87
+external-knowledge.dbappsecurity.com.cn -> 115.233.206.245
+fc.dbappsecurity.com.cn -> 115.233.206.245
+fd-1-martech.dbappsecurity.com.cn -> 115.231.227.167
+feedapi.linkedbyx.com -> 124.95.190.97
+file.dbappsecurity.com.cn -> 183.47.237.5
+file.gcsis.cn -> Unable to resolve
+fim-track.dbappsecurity.com.cn -> 115.233.206.245
+fisu.bountyteam.com -> 60.12.5.93
+form.dbappsecurity.com.cn -> Unable to resolve
+forum.91ctf.com -> 61.164.153.48
+forum.linkedbyx.com -> 122.228.10.42
+fwwb-ws.dasctf.com -> 140.143.82.101
+fwwb.dasctf.com -> 115.233.206.245
+game-manage.gcsis.cn -> 101.66.162.86
+game-pc.gcsis.cn -> 111.170.24.240
+game-wap.gcsis.cn -> 121.207.229.252
+game.gcsis.cn -> 183.131.191.207
+gc.das-ai.com -> 101.68.74.43
+gongyi.dbappsecurity.com.cn -> 115.233.206.245
+header.linkedbyx.com -> Unable to resolve
+hoop.dbappsecurity.com.cn -> 115.233.206.245
+hub-martech.dbappsecurity.com.cn -> 119.188.15.231
+hz.bountyteam.com -> 115.233.206.245
+i-cpq.dbappsecurity.com.cn -> 10.20.121.112
+ics.dbappsecurity.com.cn -> 115.233.206.245
+iec.dbappsecurity.com.cn -> Unable to resolve
+interaction.linkedbyx.com -> Unable to resolve
+internal6.dbappsecurity.com.cn -> 60.12.2.156
+isv.linkedbyx.com -> Unable to resolve
+jiance.hnroger.com -> 113.247.229.22
+jiangsu.bountyteam.com -> 115.233.206.245
+job.dbappsecurity.com.cn -> 115.233.206.245
+jqr.dbappsecurity.com.cn -> 10.20.121.128
+jqrapp.dbappsecurity.com.cn -> 10.20.121.128
+jqrfile.dbappsecurity.com.cn -> 10.20.121.128
+ky.sec110.cn -> 115.233.206.245
+leads-martech.dbappsecurity.com.cn -> 183.47.237.5
+linkedbyx.com -> 47.99.68.58
+liveapi.linkedbyx.com -> Unable to resolve
+logst-martech.dbappsecurity.com.cn -> 119.188.15.232
+ltc-api.dbappsecurity.com.cn -> 10.20.121.112
+ltc-app.dbappsecurity.com.cn -> 10.20.121.112
+ltc-conn.dbappsecurity.com.cn -> 10.20.121.112
+ltc-file.dbappsecurity.com.cn -> 10.20.121.112
+ltc-gateway.dbappsecurity.com.cn -> 10.20.121.112
+ltc-statistic.dbappsecurity.com.cn -> 10.20.121.112
+ltc.dbappsecurity.com.cn -> 10.20.121.112
+m-martech.dbappsecurity.com.cn -> 183.47.237.6
+m-oa.dbappsecurity.com.cn -> 10.20.121.112
+m-paas.dbappsecurity.com.cn -> 10.20.121.112
+m-rdms-vm.dbappsecurity.com.cn -> 10.20.121.112
+m.dbappsecurity.com.cn -> 61.164.153.50
+m1-paas.dbappsecurity.com.cn -> 10.20.121.112
+market.linkedbyx.com -> 123.129.198.249
+marketing-martech.dbappsecurity.com.cn -> 222.186.168.162
+marketingapi-martech.dbappsecurity.com.cn -> 222.186.168.163
+martech.dbappsecurity.com.cn -> 183.47.237.5
+mbbs.dbappsecurity.com.cn -> 101.68.74.43
+mehr.dbappsecurity.com.cn -> 10.50.16.73
+message.linkedbyx.com -> Unable to resolve
+mgr.linkedbyx.com -> 122.228.10.42
+msrm.dbappsecurity.com.cn -> 115.233.206.245
+online.dbappsecurity.com.cn -> 10.20.121.128
+page-martech.dbappsecurity.com.cn -> 101.69.122.166
+partner.dbappsecurity.com.cn -> 10.20.121.112
+platformapi.linkedbyx.com -> Unable to resolve
+reg.linkedbyx.com -> Unable to resolve
+report.hnroger.com -> 113.247.229.22
+salescards-martech.dbappsecurity.com.cn -> 115.231.227.167
+sandbox.dbappsecurity.com.cn -> 60.12.5.93
+scadata.dbappsecurity.com.cn -> 10.20.121.128
+schedulerapi.linkedbyx.com -> Unable to resolve
+security.dbappsecurity.com.cn -> 115.233.206.245
+service.dbappsecurity.com.cn -> 115.233.206.245
+service.linkedbyx.com -> 61.164.153.48
+services-mom.91ctf.com -> 61.164.153.48
+setting.linkedbyx.com -> 122.228.10.42
+shareapi.linkedbyx.com -> Unable to resolve
+socket.linkedbyx.com -> Unable to resolve
+starmap.dbappsecurity.com.cn -> 10.20.121.128
+static-martech.dbappsecurity.com.cn -> 122.228.223.252
+sumap.dbappsecurity.com.cn -> 115.233.206.245
+sumapsdk.dbappsecurity.com.cn -> 115.233.206.247
+supportmbbs.dbappsecurity.com.cn -> 101.68.74.43
+tapi.dbappsecurity.com.cn -> 10.20.121.128
+task.linkedbyx.com -> 101.69.128.54
+test.bountyteam.com -> Unable to resolve
+test2022.gcsis.cn -> Unable to resolve
+testmgt.bountyteam.com -> Unable to resolve
+ti.dbappsecurity.com.cn -> 10.20.121.128
+tj.sec110.cn -> 115.233.206.245
+tj2019-personal.linkedbyx.com -> Unable to resolve
+tj2019-team.linkedbyx.com -> Unable to resolve
+tplogin.bountyteam.com -> 60.12.5.93
+tq.sec110.cn -> 60.12.5.93
+trace-martech.dbappsecurity.com.cn -> 101.69.122.167
+tsb-dp.91ctf.com -> 123.129.198.249
+tsb.91ctf.com -> 61.164.153.48
+tutor.linkedbyx.com -> Unable to resolve
+tx.sec110.cn -> 115.233.206.245
+up-1-martech.dbappsecurity.com.cn -> 115.231.227.167
+upgrade.websaas.com.cn -> 10.20.121.128
+vatapi.dbappsecurity.com.cn -> 60.12.5.93
+wfblxx.rednet.cn -> Unable to resolve
+witkey-app.linkedbyx.com -> 61.164.153.48
+witkey.linkedbyx.com -> 61.164.153.48
+wopm.dbappsecurity.com.cn -> 10.20.121.112
+wp.hnroger.com -> 113.247.229.22
+www.51websec.cn -> Unable to resolve
+www.51websec.com -> Unable to resolve
+www.91ctf.com -> 61.164.153.48
+www.bountyteam.com -> 115.233.206.245
+www.cyberslab.com -> Unable to resolve
+www.das-ai.com -> 101.68.74.43
+www.dbappsecurity.com.cn -> 115.227.35.42
+www.gcsis.cn -> 122.228.223.242
+www.hn12377.cn -> 222.244.103.79
+www.sec110.cn -> 115.233.206.245
+www.thorsrc.cn -> Unable to resolve
+www1.dbappsecurity.com.cn -> Unable to resolve
+wx.das-ai.com -> 10.20.121.128
+xhlj-cxs-ws.dasctf.com -> 140.143.82.101
+xhlj-cxs.dasctf.com -> 115.233.206.245
+xhlj2022-api.gcsis.cn -> 47.110.130.159
+xly.91ctf.com -> 122.228.10.42
+xpro-adl.91ctf.com -> 61.164.153.48
+yayun.dbappsecurity.com.cn -> 122.228.223.252
+zjss.dasctf.com -> 116.153.4.140
+zp.dbappsecurity.com.cn -> Unable to resolve
+ztypt.dbappsecurity.com.cn -> 115.233.206.245
