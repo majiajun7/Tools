@@ -391,9 +391,9 @@ class VCenterUpdaterGUI:
             df.columns = df.columns.str.strip()
             
             # 检查必需的列
-            required_columns = ['VM', '资源使用人', '使用人部门', '资产编号']
+            required_columns = ['VM', 'AD_User']
             missing_columns = [col for col in required_columns if col not in df.columns]
-            
+
             if missing_columns:
                 self.log(f"Excel文件缺少必需的列: {missing_columns}", "ERROR")
                 return
@@ -449,9 +449,7 @@ class VCenterUpdaterGUI:
                     
                     # 准备要更新的属性
                     attributes = {
-                        'CMDB_ID': row.get('资产编号', ''),
-                        'VM_Owner': row.get('资源使用人', ''),
-                        'Department': row.get('使用人部门', '')
+                        'AD_User': row.get('AD_User', '')
                     }
                     
                     # 过滤空值
